@@ -1,0 +1,14 @@
+# Raw Kaggle files and intermediate parquet are not committed (see data/README.md).
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+.ipynb_checkpoints/

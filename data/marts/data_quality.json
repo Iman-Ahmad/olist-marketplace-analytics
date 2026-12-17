@@ -1,0 +1,30 @@
+{
+  "table_rows": {
+    "orders": 99441,
+    "order_items": 112650,
+    "payments": 103886,
+    "reviews": 99224,
+    "customers": 99441,
+    "sellers": 3095,
+    "products": 32951,
+    "translation": 71
+  },
+  "unique_customers": 96096,
+  "orders_without_items": 775,
+  "orders_without_payment": 1,
+  "orders_without_review": 768,
+  "orders_with_multiple_reviews": 547,
+  "duplicate_review_ids": 814,
+  "products_missing_category": 610,
+  "categories_missing_translation": [
+    "pc_gamer",
+    "portateis_cozinha_e_preparadores_de_alimentos"
+  ],
+  "orders_payment_mismatch_over_1": 249,
+  "carrier_date_before_purchase": 166,
+  "delivered_without_delivery_date": 8,
+  "delivery_date_on_undelivered": 6,
+  "items_freight_above_price": 4124,
+  "zero_value_payments": 9,
+  "payment_type_not_defined": 3
+}

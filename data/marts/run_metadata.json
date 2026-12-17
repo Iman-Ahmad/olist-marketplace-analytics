@@ -1,0 +1,8 @@
+{
+  "window_start": "2017-01-01",
+  "window_end": "2018-08-31",
+  "first_full_week": "2017-01-02",
+  "last_full_week": "2018-08-20",
+  "min_units_for_planning": 30,
+  "products_in_planning": 380
+}
