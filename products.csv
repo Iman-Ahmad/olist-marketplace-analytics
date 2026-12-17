@@ -1,8 +1,0 @@
-name,category,price,quantity,available
-Laptop, electronics,899.99,5,True
-Mouse,Electronics,29.99,12,True
-Keyboard,Electronics,59.99,0,False
-Monitor,Electronics,,4,True
-Headphones,Accessories,79.99,8,True
-Webcam,Accessories,49.99,0,False
-Mouse,Electronics,29.99 USD,12,True
